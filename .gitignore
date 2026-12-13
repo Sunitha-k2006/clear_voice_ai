@@ -1,0 +1,32 @@
+# Local secrets and configuration
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Local databases and generated files
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.err
+
+# JavaScript dependencies and builds
+node_modules/
+dist/
+dist-ssr/
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
